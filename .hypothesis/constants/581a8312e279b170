@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\google\cloud\speech_v1\services\adaptation\transports\grpc_asyncio.py
+# hypothesis_version: 6.151.4
+
+['OK', 'create_custom_class', 'create_phrase_set', 'delete_custom_class', 'delete_phrase_set', 'get_custom_class', 'get_operation', 'get_phrase_set', 'grpc', 'grpc_asyncio', 'kind', 'list_custom_classes', 'list_operations', 'list_phrase_set', 'metadata', 'payload', 'request', 'requestMethod', 'response', 'rpcName', 'serviceName', 'status', 'update_custom_class', 'update_phrase_set', 'utf-8']

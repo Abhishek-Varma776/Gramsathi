@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\openai\types\beta\chatkit\chatkit_thread_item_list.py
+# hypothesis_version: 6.151.4
+
+['Data', 'DataChatKitTask', 'DataChatKitTaskGroup', 'chatkit.task', 'chatkit.task_group', 'chatkit.thread_item', 'completed', 'custom', 'in_progress', 'list', 'thought', 'type']

@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\google\cloud\speech_v1\services\adaptation\client.py
+# hypothesis_version: 6.151.4
+
+['.googleapis.com', '.mtls.googleapis.com', 'AdaptationClient', '_credentials', 'always', 'api_key', 'append', 'async', 'auto', 'credentials', 'credentialsInfo', 'credentialsType', 'custom_class.name', 'false', 'folders/{folder}', 'get_cred_info', 'googleapis.com', 'grpc', 'grpc_asyncio', 'name', 'never', 'parent', 'phrase_set.name', 'projects/{project}', 'rest', 'serviceName', 'true', 'universeDomain', 'universe_domain']

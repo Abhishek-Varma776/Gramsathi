@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\core\metrics.py
+# hypothesis_version: 6.151.4
+
+[0.7, 0.9, 'Total AI API errors', 'Total AI tokens used', 'Total HTTP requests', 'Total cache hits', 'Total cache misses', 'Total cache requests', 'Total system errors', 'active_sessions', 'ai_api_errors_total', 'ai_tokens_used_total', 'cache_hits_total', 'cache_misses_total', 'cache_requests_total', 'component', 'confidence_level', 'database', 'detected_language', 'endpoint', 'environment', 'error_type', 'google', 'gramsathi_ai_app', 'high', 'http_requests_total', 'intent', 'language', 'low', 'medium', 'method', 'metrics', 'model', 'operation', 'service', 'status', 'system_errors_total', 'version']

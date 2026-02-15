@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elasticsearch\_async\client\text_structure.py
+# hypothesis_version: 6.151.4
+
+['GET', 'POST', 'accept', 'application/json', 'application/x-ndjson', 'charset', 'column_names', 'content-type', 'delimited', 'delimiter', 'disabled', 'documents_to_sample', 'ecs_compatibility', 'error_trace', 'explain', 'field', 'filter_path', 'format', 'grok_pattern', 'has_header_row', 'human', 'index', 'lines_to_sample', 'messages', 'ndjson', 'pretty', 'quote', 'semi_structured_text', 'should_trim_fields', 'text', 'text_files', 'timeout', 'timestamp_field', 'timestamp_format', 'v1', 'xml']

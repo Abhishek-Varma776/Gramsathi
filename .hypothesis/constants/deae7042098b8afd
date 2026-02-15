@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elasticsearch\_sync\client\shutdown.py
+# hypothesis_version: 6.151.4
+
+['/_nodes/shutdown', 'DELETE', 'GET', 'PUT', 'accept', 'allocation_delay', 'application/json', 'content-type', 'error_trace', 'filter_path', 'human', 'master_timeout', 'pretty', 'reason', 'target_node_name', 'timeout', 'type']

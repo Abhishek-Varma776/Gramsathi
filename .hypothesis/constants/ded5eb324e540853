@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\google\cloud\texttospeech_v1\services\text_to_speech_long_audio_synthesize\transports\grpc_asyncio.py
+# hypothesis_version: 6.151.4
+
+[5000.0, 'OK', 'get_operation', 'grpc', 'grpc_asyncio', 'kind', 'list_operations', 'metadata', 'payload', 'request', 'requestMethod', 'response', 'rpcName', 'serviceName', 'status', 'utf-8']

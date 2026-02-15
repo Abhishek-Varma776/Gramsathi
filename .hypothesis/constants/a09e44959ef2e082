@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\core\logging.py
+# hypothesis_version: 6.151.4
+
+[1000, 'Incoming request', 'Response sent', '[REDACTED]', '__call__', 'args', 'args_count', 'audio_data', 'avg', 'check_name', 'count', 'created', 'credential', 'details', 'duration', 'duration_ms', 'email', 'error', 'error_type', 'exc_info', 'exc_text', 'exception', 'filename', 'funcName', 'function', 'getMessage', 'gramsathi_ai', 'gramsathi_ai.health', 'healthy', 'json', 'key', 'kwargs_keys', 'level', 'levelname', 'levelno', 'line', 'lineno', 'logger', 'max', 'message', 'method', 'min', 'module', 'msecs', 'msg', 'name', 'operation', 'overall', 'password', 'path', 'pathname', 'personal_info', 'phone', 'process', 'processName', 'processing_time', 'relativeCreated', 'request_id', 'secret', 'stack_info', 'status', 'status_code', 'success', 'thread', 'threadName', 'timestamp', 'token', 'total', 'unhealthy', 'user_agent']

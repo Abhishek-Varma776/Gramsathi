@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\services\database.py
+# hypothesis_version: 6.151.4
+
+[100, '$search', '$set', '$text', 'T', '_id', 'application_deadline', 'category', 'created_at', 'description.hi', 'description.te', 'education', 'id', 'institution', 'institution_type', 'is_active', 'job_type', 'jobs', 'json', 'keywords', 'level', 'location', 'name.hi', 'name.te', 'organization', 'ping', 'provider', 'scheme_type', 'schemes', 'skill_level', 'skills', 'stats', 'title.hi', 'title.te', 'updated_at']

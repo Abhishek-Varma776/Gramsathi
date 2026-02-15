@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\google\cloud\speech_v1\services\speech\transports\rest.py
+# hypothesis_version: 6.151.4
+
+[400, '/v1/operations', 'Content-Type', 'GetOperation', 'ListOperations', 'LongRunningRecognize', 'Recognize', 'SpeechRestTransport', 'application/json', 'get', 'headers', 'httpRequest', 'httpResponse', 'https', 'metadata', 'method', 'payload', 'requestMethod', 'requestUrl', 'rest', 'rpcName', 'serviceName', 'status', 'uri', 'utf-8', 'v1', '{host}{uri}']

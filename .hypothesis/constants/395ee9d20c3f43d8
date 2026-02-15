@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\core\__init__.py
+# hypothesis_version: 6.151.4
+
+['ErrorContext', 'ErrorHandler', 'ErrorResponse', 'ErrorSeverity', 'FallbackChain', 'FallbackManager', 'FallbackProvider', 'FallbackResult', 'FallbackStrategy', 'HealthCheck', 'HealthMonitor', 'HealthStatus', 'ServiceType', 'TextModeFallback', 'check_external_api', 'get_fallback_manager', 'get_health_monitor', 'handle_error']

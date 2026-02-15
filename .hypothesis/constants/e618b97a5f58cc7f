@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elasticsearch\_async\client\snapshot.py
+# hypothesis_version: 6.151.4
+
+['/_snapshot', '/_snapshot/_status', 'DELETE', 'GET', 'POST', 'PUT', 'accept', 'after', 'application/json', 'content-type', 'error_trace', 'feature_states', 'filter_path', 'from_sort_value', 'human', 'ignore_unavailable', 'include_aliases', 'include_global_state', 'include_repository', 'index_details', 'index_names', 'index_settings', 'indices', 'local', 'master_timeout', 'metadata', 'offset', 'order', 'partial', 'pretty', 'rename_pattern', 'rename_replacement', 'repository', 'settings', 'size', 'slm_policy_filter', 'sort', 't.Literal[-1]', 't.Literal[0]', 'timeout', 'type', 'verbose', 'verify', 'wait_for_completion']

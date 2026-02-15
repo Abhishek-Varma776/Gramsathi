@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elasticsearch\_async\client\rollup.py
+# hypothesis_version: 6.151.4
+
+['/_rollup/data', '/_rollup/job', 'DELETE', 'GET', 'POST', 'PUT', 'accept', 'aggregations', 'aggs', 'application/json', 'content-type', 'cron', 'error_trace', 'filter_path', 'groups', 'headers', 'human', 'id', 'index', 'index_pattern', 'metrics', 'page_size', 'pretty', 'query', 'rollup.delete_job', 'rollup.get_jobs', 'rollup.put_job', 'rollup.rollup_search', 'rollup.start_job', 'rollup.stop_job', 'rollup_index', 'size', 'timeout', 'typed_keys', 'wait_for_completion']

@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\utils\security.py
+# hypothesis_version: 6.151.4
+
+['.', '[AADHAAR]', '[CARD]', '[EMAIL]', '[IP]', '[PAN]', '[PHONE]', '[URL]', 'aadhaar', 'address', 'auto', 'bcrypt', 'credit_card', 'email', 'end', 'exp', 'iat', 'ignore', 'ipAddress', 'ip_address', 'location', 'name', 'pan', 'phone', 'phone_indian', 'phone_international', 'session_id', 'start', 'type', 'url', 'user_id', 'utf-8', 'value']

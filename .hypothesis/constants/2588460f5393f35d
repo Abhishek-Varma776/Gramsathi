@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elasticsearch\_sync\client\slm.py
+# hypothesis_version: 6.151.4
+
+['/_slm/policy', '/_slm/start', '/_slm/stats', '/_slm/status', '/_slm/stop', 'DELETE', 'GET', 'POST', 'PUT', 'accept', 'application/json', 'config', 'content-type', 'error_trace', 'filter_path', 'human', 'master_timeout', 'name', 'policy_id', 'pretty', 'repository', 'retention', 'schedule', 'slm.delete_lifecycle', 'slm.get_lifecycle', 'slm.get_stats', 'slm.get_status', 'slm.put_lifecycle', 'slm.start', 'slm.stop', 'timeout']

@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\openai\resources\batches.py
+# hypothesis_version: 6.151.4
+
+['/batches', '/v1/chat/completions', '/v1/completions', '/v1/embeddings', '/v1/moderations', '/v1/responses', '24h', 'AsyncBatches', 'Batches', 'after', 'completion_window', 'endpoint', 'input_file_id', 'limit', 'metadata', 'output_expires_after']

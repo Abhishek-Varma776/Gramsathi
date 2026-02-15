@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elasticsearch\_sync\client\ingest.py
+# hypothesis_version: 6.151.4
+
+['/_ingest/geoip/stats', '/_ingest/pipeline', 'DELETE', 'GET', 'POST', 'PUT', '_meta', 'accept', 'application/json', 'classic', 'configuration', 'content-type', 'deprecated', 'description', 'docs', 'error_trace', 'field_access_pattern', 'filter_path', 'flexible', 'human', 'id', 'if_version', 'ingest.geo_ip_stats', 'ingest.get_pipeline', 'ingest.put_pipeline', 'ingest.simulate', 'master_timeout', 'maxmind', 'meta', 'name', 'on_failure', 'pipeline', 'pretty', 'processors', 'summary', 'timeout', 'verbose', 'version']

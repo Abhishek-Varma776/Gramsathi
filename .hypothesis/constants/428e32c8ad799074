@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elasticsearch\_sync\client\search_application.py
+# hypothesis_version: 6.151.4
+
+['DELETE', 'GET', 'POST', 'PUT', 'accept', 'application/json', 'collection_name', 'content-type', 'create', 'debug', 'error_trace', 'event_type', 'filter_path', 'from', 'from_', 'human', 'name', 'page_view', 'params', 'payload', 'pretty', 'q', 'search', 'search_application', 'search_click', 'size', 'typed_keys']

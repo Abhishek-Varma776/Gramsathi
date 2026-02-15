@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymongo\synchronous\database.py
+# hypothesis_version: 6.151.4
+
+['$cmd', '$external', 'MongoClient', '_', '_id', 'background', 'clusteredIndex', 'comment', 'corrupt', 'cursor', 'drop', 'encryptedFields', 'encrypted_fields', 'exception', 'filter', 'firstBatch', 'full', 'listCollections', 'name', 'nameOnly', 'ns not found', 'raw', 'result', 'scandata', 'valid', 'validate']

@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\openai\resources\beta\realtime\transcription_sessions.py
+# hypothesis_version: 6.151.4
+
+['OpenAI-Beta', 'assistants=v2', 'audio', 'client_secret', 'g711_alaw', 'g711_ulaw', 'include', 'input_audio_format', 'modalities', 'pcm16', 'text', 'turn_detection']

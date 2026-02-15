@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elasticsearch\_async\client\sql.py
+# hypothesis_version: 6.151.4
+
+['/_sql', '/_sql/close', '/_sql/translate', 'DELETE', 'GET', 'POST', 'accept', 'application/json', 'catalog', 'cbor', 'columnar', 'content-type', 'csv', 'cursor', 'delimiter', 'error_trace', 'fetch_size', 'filter', 'filter_path', 'format', 'human', 'id', 'index_using_frozen', 'json', 'keep_alive', 'keep_on_completion', 'page_timeout', 'params', 'pretty', 'project_routing', 'query', 'request_timeout', 'runtime_mappings', 'smile', 'sql.clear_cursor', 'sql.delete_async', 'sql.get_async', 'sql.get_async_status', 'sql.query', 'sql.translate', 'time_zone', 'tsv', 'txt', 'yaml']

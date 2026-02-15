@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\openai\types\beta\realtime\response_create_event_param.py
+# hypothesis_version: 6.151.4
+
+['Response', 'ResponseTool', 'alloy', 'ash', 'audio', 'auto', 'ballad', 'coral', 'echo', 'function', 'g711_alaw', 'g711_ulaw', 'inf', 'none', 'pcm16', 'response.create', 'sage', 'shimmer', 'text', 'verse']

@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elasticsearch\_async\client\ccr.py
+# hypothesis_version: 6.151.4
+
+['/_ccr/auto_follow', '/_ccr/stats', 'DELETE', 'GET', 'POST', 'PUT', 'accept', 'all', 'application/json', 'ccr.follow', 'ccr.follow_info', 'ccr.follow_stats', 'ccr.forget_follower', 'ccr.pause_follow', 'ccr.resume_follow', 'ccr.stats', 'ccr.unfollow', 'content-type', 'data_stream_name', 'error_trace', 'filter_path', 'follow_index_pattern', 'follower_cluster', 'follower_index', 'follower_index_uuid', 'human', 'index', 'index-setting', 'leader_index', 'master_timeout', 'max_retry_delay', 'name', 'pretty', 'read_poll_timeout', 'remote_cluster', 'settings', 'timeout']

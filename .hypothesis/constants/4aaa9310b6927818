@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\api\monitoring.py
+# hypothesis_version: 6.151.4
+
+[100, 200, 404, 500, 503, 1000, '/alerts', '/health', '/health/live', '/health/ready', '/health/{check_name}', '/metrics', '/monitoring', '/stats', '/test-alert', 'Health check failed', 'Service not ready', 'Test Alert', 'Test alert sent', 'This is a test alert', 'alerts', 'api.monitoring', 'by_severity', 'checks', 'critical', 'error', 'health', 'info', 'message', 'monitoring', 'not_ready', 'ok', 'ready', 'recent_count', 'severity', 'status', 'success', 'summary', 'test', 'timestamp', 'total', 'uptime_seconds', 'warning']

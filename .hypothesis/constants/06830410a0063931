@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\azure\core\rest\_helpers.py
+# hypothesis_version: 6.151.4
+
+[b"encoding='utf-8'", b"encoding='utf8'", '&', '=', 'Content-Length', 'Content-Type', '__aiter__', '__iter__', 'application/json', 'body', 'boundary', 'charset', 'content-type', 'data', 'files', 'format_parameters', 'multipart_mixed_info', 'policies', 'query', 'read', 'replace', 'serialize', 'set_bytes_body', 'set_formdata_body', 'set_json_body', 'set_multipart_mixed', 'set_text_body', 'set_xml_body', 'text/plain', 'utf-8', 'utf-8-sig', 'utf8']

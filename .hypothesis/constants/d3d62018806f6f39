@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\api\voice.py
+# hypothesis_version: 6.151.4
+
+[0.0, 1024, 5000, '/api/v1/voice/stream', '/api/v1/voice/text', '/api/v1/voice/upload', '/health', '/stream', '/text', '/text-only', '/upload', '/voice', 'Audio file is empty', 'User query text', 'audio', 'audio/flac', 'audio/mp3', 'audio/mpeg', 'audio/ogg', 'audio/wav', 'audio/wave', 'audio/webm', 'audio/x-wav', 'audio_url', 'automatic_fallback', 'data', 'end', 'endpoints', 'error', 'features', 'healthy', 'is_final', 'limits', 'max_audio_size_mb', 'max_text_length', 'message', 'ping', 'pong', 'response', 'service', 'status', 'text', 'text_input', 'text_only_mode', 'text_only_query', 'text_query', 'transcribed_text', 'transcription', 'type', 'voice', 'voice_interface', 'voice_upload', 'websocket_stream', 'websocket_streaming']

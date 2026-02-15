@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elasticsearch\_sync\client\watcher.py
+# hypothesis_version: 6.151.4
+
+['/_watcher/_start', '/_watcher/_stop', '/_watcher/stats', ':', 'DELETE', 'GET', 'POST', 'PUT', 'accept', 'action_modes', 'actions', 'active', 'alternative_input', 'application/json', 'condition', 'content-type', 'debug', 'emit_stacktraces', 'error_trace', 'filter_path', 'from', 'from_', 'human', 'if_primary_term', 'if_seq_no', 'ignore_condition', 'input', 'metadata', 'pretty', 'query', 'record_execution', 'search_after', 'simulated_actions', 'size', 'sort', 'throttle_period', 'transform', 'trigger', 'trigger_data', 'version', 'watch']

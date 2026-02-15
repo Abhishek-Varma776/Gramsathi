@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\azure\core\tracing\_abstract_span.py
+# hypothesis_version: 6.151.4
+
+[400, 443, 504, '504', 'SpanType', 'User-Agent', 'child_span', 'component', 'error.type', 'http', 'http.method', 'http.status_code', 'http.url', 'http.user_agent', 'net.peer.name', 'net.peer.port']

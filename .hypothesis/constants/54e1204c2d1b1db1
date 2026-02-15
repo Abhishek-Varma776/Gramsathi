@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\openai\resources\audio\speech.py
+# hypothesis_version: 6.151.4
+
+['/audio/speech', 'Accept', 'AsyncSpeech', 'Speech', 'aac', 'alloy', 'ash', 'audio', 'ballad', 'cedar', 'coral', 'echo', 'flac', 'input', 'instructions', 'marin', 'model', 'mp3', 'opus', 'pcm', 'response_format', 'sage', 'shimmer', 'speed', 'sse', 'stream_format', 'verse', 'voice', 'wav']

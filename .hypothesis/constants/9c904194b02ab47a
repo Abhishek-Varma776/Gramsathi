@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\core\fallback.py
+# hypothesis_version: 6.151.4
+
+['FallbackChain', 'ai_reasoning', 'audio_url', 'cache', 'education', 'general', 'job', 'knowledge_base', 'language_detection', 'mode', 'response', 'scheme', 'skill', 'speech_to_text', 'text', 'text_to_speech']

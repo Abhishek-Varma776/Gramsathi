@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elasticsearch\_async\client\monitoring.py
+# hypothesis_version: 6.151.4
+
+['/_monitoring/bulk', 'PUT', 'accept', 'application/json', 'application/x-ndjson', 'content-type', 'error_trace', 'filter_path', 'human', 'interval', 'monitoring.bulk', 'operations', 'pretty', 'system_api_version', 'system_id']

@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\core\graceful_degradation.py
+# hypothesis_version: 6.151.4
+
+[0.2, 0.3, 0.5, 'ai_reasoning', 'ai_service', 'available_features', 'cache', 'caching', 'components', 'consecutive_failures', 'conversation_context', 'database', 'degradation_level', 'degraded', 'disabled_features', 'failed', 'failure_count', 'full_functionality', 'intent_classifier', 'knowledge_base', 'knowledge_search', 'language_detection', 'language_detector', 'last_failure', 'last_success', 'minor_degradation', 'moderate_degradation', 'operational', 'severe_degradation', 'speech_to_text', 'status', 'text_to_speech', 'unknown', 'voice_input', 'voice_output']

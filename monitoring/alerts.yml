@@ -1,0 +1,83 @@
+groups:
+  - name: gramsathi_ai_alerts
+    interval: 30s
+    rules:
+      # High error rate
+      - alert: HighErrorRate
+        expr: rate(http_requests_total{status=~"5.."}[5m]) > 0.05
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "High error rate detected"
+          description: "Error rate is {{ $value }} errors per second for {{ $labels.instance }}"
+
+      # High latency
+      - alert: HighLatency
+        expr: histogram_quantile(0.95, rate(http_request_duration_seconds_bucket[5m])) > 5
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High latency detected"
+          description: "95th percentile latency is {{ $value }} seconds for {{ $labels.instance }}"
+
+      # Service down
+      - alert: ServiceDown
+        expr: up{job="gramsathi-ai"} == 0
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "GramSathi AI service is down"
+          description: "Service {{ $labels.instance }} has been down for more than 2 minutes"
+
+      # High memory usage
+      - alert: HighMemoryUsage
+        expr: (process_resident_memory_bytes / 1024 / 1024) > 1024
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High memory usage"
+          description: "Memory usage is {{ $value }}MB for {{ $labels.instance }}"
+
+      # Database connection issues
+      - alert: DatabaseConnectionFailure
+        expr: rate(database_connection_errors_total[5m]) > 0.1
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Database connection failures"
+          description: "Database connection error rate is {{ $value }} for {{ $labels.instance }}"
+
+      # Speech API failures
+      - alert: SpeechAPIFailure
+        expr: rate(speech_api_errors_total[5m]) > 0.1
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Speech API failures"
+          description: "Speech API error rate is {{ $value }} for {{ $labels.instance }}"
+
+      # AI API failures
+      - alert: AIAPIFailure
+        expr: rate(ai_api_errors_total[5m]) > 0.1
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "AI API failures"
+          description: "AI API error rate is {{ $value }} for {{ $labels.instance }}"
+
+      # Cache miss rate too high
+      - alert: HighCacheMissRate
+        expr: rate(cache_misses_total[5m]) / rate(cache_requests_total[5m]) > 0.8
+        for: 10m
+        labels:
+          severity: info
+        annotations:
+          summary: "High cache miss rate"
+          description: "Cache miss rate is {{ $value }} for {{ $labels.instance }}"

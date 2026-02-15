@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymongo\__init__.py
+# hypothesis_version: 6.151.4
+
+['2d', '2dsphere', 'ASCENDING', 'AsyncMongoClient', 'CursorType', 'DESCENDING', 'DeleteMany', 'DeleteOne', 'GEO2D', 'GEOSPHERE', 'HASHED', 'IndexModel', 'InsertOne', 'MongoClient', 'ReadPreference', 'ReplaceOne', 'ReturnDocument', 'TEXT', 'UpdateMany', 'UpdateOne', 'WriteConcern', '__version__', 'get_version_string', 'has_c', 'hashed', 'text', 'timeout', 'version', 'version_tuple']

@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\utils\middleware.py
+# hypothesis_version: 6.151.4
+
+[100, 301, 429, 10000, '1; mode=block', 'DENY', 'Location', 'PATCH', 'POST', 'PUT', 'Permissions-Policy', 'Redirecting to HTTPS', 'Referrer-Policy', 'Retry-After', 'X-Forwarded-Proto', 'X-Frame-Options', 'X-Process-Time', 'X-XSS-Protection', 'body', 'client_ip', "default-src 'self'", 'detail', 'development', 'error', 'http.request', 'https', 'ignore', 'method', 'nosniff', 'path', 'process_time', 'retry_after', 'status_code', 'type', 'unknown', 'user-agent', 'user_agent', 'utf-8']

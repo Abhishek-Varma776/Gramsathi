@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\azure\core\pipeline\policies\_retry.py
+# hypothesis_version: 6.151.4
+
+[0.8, 120, 202, 400, 408, 429, 500, 502, 503, 504, 506, 999, 604800, 'AllHttpResponseType', 'ClsRetryPolicy', 'DELETE', 'GET', 'HEAD', 'HTTPRequestType', 'HTTPResponseType', 'OPTIONS', 'PATCH', 'POST', 'PUT', 'Request timeout', 'Response timeout', 'Retry-After', 'RetryPolicyBase', 'TRACE', 'backoff', 'body_position', 'connect', 'connection_config', 'connection_timeout', 'exponential', 'file_positions', 'fixed', 'history', 'http_request', 'http_response', 'max_backoff', 'methods', 'read', 'retry_backoff_factor', 'retry_backoff_max', 'retry_connect', 'retry_count', 'retry_mode', 'retry_on_methods', 'retry_read', 'retry_status', 'retry_total', 'status', 'timeout', 'total']

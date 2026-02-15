@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\azure\core\pipeline\policies\_utils.py
+# hypothesis_version: 6.151.4
+
+[1000.0, ' ,', '"', '=', 'Invalid HTTP date', 'WWW-Authenticate', 'retry-after', 'retry-after-ms', 'x-ms-retry-after-ms']

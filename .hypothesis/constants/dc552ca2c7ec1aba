@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elastic_transport\_node\_http_urllib3.py
+# hypothesis_version: 6.151.4
+
+['1.1', 'CERT_NONE', 'CERT_REQUIRED', 'assert_fingerprint', 'assert_hostname', 'ca_certs', 'cert_file', 'cert_reqs', 'content-encoding', 'gzip', 'https', 'key_file', 'ssl_context', 'timeout', 'ur', 'urllib3']

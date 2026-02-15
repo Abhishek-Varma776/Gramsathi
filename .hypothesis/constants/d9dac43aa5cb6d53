@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\core\health.py
+# hypothesis_version: 6.151.4
+
+[5.0, 200, 503, '/health', '/health/live', '/health/ready', '/health/{component}', 'Cache is operational', '__health_check__', 'ai_service', 'alive', 'cache', 'components', 'database', 'degraded', 'details', 'healthy', 'is_configured', 'last_check', 'message', 'name', 'ok', 'ready', 'speech_service', 'status', 'timestamp', 'unhealthy', 'unknown']

@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elastic_transport\_node\_http_aiohttp.py
+# hypothesis_version: 6.151.4
+
+['.', '1.1', ':', 'GET', 'HEAD', '^([0-9]+)', 'accept', 'accept-encoding', 'ai', 'aiohttp.Fingerprint', 'content-encoding', 'gzip', 'https', 'ssl', 'user-agent']

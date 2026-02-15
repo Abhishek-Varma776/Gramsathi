@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elastic_transport\client_utils.py
+# hypothesis_version: 6.151.4
+
+[443, '$', '/', ':', 'CloudId', 'DEFAULT', 'DefaultType', 'T', '[]', '^\\.post[0-9]*$', 'ascii', 'authorization', 'basic_auth_to_header', 'client_meta_version', 'create_user_agent', 'dataclasses', 'http', 'https', 'p', 'parse_cloud_id', 'percent_encode', 'resolve_default', 'strict', 'to_bytes', 'to_str', 'url_to_node_config', 'utf-8']

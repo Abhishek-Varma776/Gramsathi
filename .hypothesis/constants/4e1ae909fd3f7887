@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\google\cloud\speech_v1\types\cloud_speech.py
+# hypothesis_version: 6.151.4
+
+['RecognitionAudio', 'RecognitionConfig', 'RecognitionMetadata', 'RecognizeRequest', 'RecognizeResponse', 'SpeechAdaptationInfo', 'SpeechContext', 'WordInfo', 'audio_source', 'output_type', 'streaming_request']

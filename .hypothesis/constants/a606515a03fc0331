@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\google\cloud\speech_v1\services\adaptation\transports\rest.py
+# hypothesis_version: 6.151.4
+
+[400, 'Content-Type', 'CreateCustomClass', 'CreatePhraseSet', 'DeleteCustomClass', 'DeletePhraseSet', 'GetCustomClass', 'GetOperation', 'GetPhraseSet', 'ListCustomClasses', 'ListOperations', 'ListPhraseSet', 'UpdateCustomClass', 'UpdatePhraseSet', 'application/json', 'headers', 'httpRequest', 'httpResponse', 'https', 'metadata', 'method', 'payload', 'requestMethod', 'requestUrl', 'rest', 'rpcName', 'serviceName', 'status', 'uri', 'utf-8', '{host}{uri}']

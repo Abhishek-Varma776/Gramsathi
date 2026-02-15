@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\core\exceptions.py
+# hypothesis_version: 6.151.4
+
+['general_error', 'no_results_found', 'service_unavailable', 'transcription_failed']

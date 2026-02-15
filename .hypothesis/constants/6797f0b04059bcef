@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\azure\core\exceptions.py
+# hypothesis_version: 6.151.4
+
+[2048, '\nException Details:', '\nInner error: {}', '\nMessage: {}', '\nTarget: {}', '({}) {}\n{}', 'AzureError', 'Code: {}', 'DecodeError', 'DeserializationError', 'HTTPRequestType', 'HTTPResponseType', 'HttpResponseError', 'KeyType', 'ODataV4Error', 'ODataV4Format', 'ResourceExistsError', 'ResponseNotReadError', 'SelfODataV4Format', 'SerializationError', 'ServiceRequestError', 'ServiceResponseError', 'StreamClosedError', 'StreamConsumedError', 'ValueType', 'code', 'continuation_token', 'details', 'error', 'error_format', 'innererror', 'message', 'model', 'target', '{}\nContent: {}', '{}, {}: {}']

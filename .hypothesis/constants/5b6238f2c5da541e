@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elasticsearch\_async\client\_base.py
+# hypothesis_version: 6.151.4
+
+[200, 299, 300, 404, '.', '/', '/_nodes/_all/http', ':', 'Accept', 'BaseClient', 'Content-Type', 'Elasticsearch', 'GET', 'HEAD', '\\"([^\\"]*)\\"', '\\g<1>', 'accept', 'authorization', 'error', 'host', 'http', 'master', 'nodes', 'port', 'publish_address', 'roles', 'type', 'warning', 'x-elastic-product']

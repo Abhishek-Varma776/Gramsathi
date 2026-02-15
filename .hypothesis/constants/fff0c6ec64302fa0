@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\openai\resources\vector_stores\file_batches.py
+# hypothesis_version: 6.151.4
+
+[1000, 'AsyncFileBatches', 'FileBatches', 'OpenAI-Beta', 'after', 'asc', 'assistants', 'assistants=v2', 'asyncio', 'attributes', 'before', 'cancelled', 'chunking_strategy', 'completed', 'desc', 'failed', 'file_ids', 'files', 'filter', 'in_progress', 'limit', 'openai-poll-after-ms', 'order', 'trio', 'true']

@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\openai\resources\audio\translations.py
+# hypothesis_version: 6.151.4
+
+['/audio/translations', 'AsyncTranslations', 'Content-Type', 'Translations', 'diarized_json', 'file', 'json', 'model', 'multipart/form-data', 'prompt', 'response_format', 'srt', 'temperature', 'text', 'verbose_json', 'vtt']

@@ -1,0 +1,23 @@
+{
+  "name": "gramsathi-ai-aws-deployment",
+  "version": "0.1.0",
+  "description": "AWS Lambda deployment configuration for GramSathi AI",
+  "private": true,
+  "scripts": {
+    "deploy": "serverless deploy",
+    "deploy:dev": "serverless deploy --stage dev",
+    "deploy:staging": "serverless deploy --stage staging",
+    "deploy:prod": "serverless deploy --stage prod",
+    "remove": "serverless remove",
+    "logs": "serverless logs -f orchestrator --tail",
+    "info": "serverless info"
+  },
+  "devDependencies": {
+    "serverless": "^3.38.0",
+    "serverless-offline": "^13.3.0",
+    "serverless-python-requirements": "^6.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

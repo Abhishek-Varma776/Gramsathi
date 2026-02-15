@@ -1,0 +1,185 @@
+service: gramsathi-ai
+
+frameworkVersion: '3'
+
+provider:
+  name: aws
+  runtime: python3.11
+  stage: ${opt:stage, 'dev'}
+  region: ${opt:region, 'ap-south-1'}  # Mumbai region for India
+  memorySize: 1024
+  timeout: 30
+  
+  # Environment variables
+  environment:
+    APP_ENVIRONMENT: ${self:provider.stage}
+    DB_MONGODB_URL: ${ssm:/gramsathi-ai/${self:provider.stage}/mongodb-url}
+    DB_REDIS_URL: ${ssm:/gramsathi-ai/${self:provider.stage}/redis-url}
+    DB_ELASTICSEARCH_URL: ${ssm:/gramsathi-ai/${self:provider.stage}/elasticsearch-url}
+    SPEECH_GOOGLE_CLOUD_PROJECT_ID: ${ssm:/gramsathi-ai/${self:provider.stage}/google-project-id}
+    AI_OPENAI_API_KEY: ${ssm:/gramsathi-ai/${self:provider.stage}/openai-api-key~true}
+    SECURITY_SECRET_KEY: ${ssm:/gramsathi-ai/${self:provider.stage}/secret-key~true}
+    SECURITY_FORCE_HTTPS: true
+    SECURITY_ANONYMIZE_LOGS: true
+    SECURITY_LOG_USER_QUERIES: false
+  
+  # IAM role statements
+  iam:
+    role:
+      statements:
+        - Effect: Allow
+          Action:
+            - ssm:GetParameter
+            - ssm:GetParameters
+          Resource: 
+            - arn:aws:ssm:${self:provider.region}:*:parameter/gramsathi-ai/${self:provider.stage}/*
+        - Effect: Allow
+          Action:
+            - logs:CreateLogGroup
+            - logs:CreateLogStream
+            - logs:PutLogEvents
+          Resource: 
+            - arn:aws:logs:${self:provider.region}:*:log-group:/aws/lambda/*
+        - Effect: Allow
+          Action:
+            - s3:GetObject
+            - s3:PutObject
+          Resource:
+            - arn:aws:s3:::gramsathi-ai-${self:provider.stage}-audio/*
+  
+  # VPC configuration for database access
+  vpc:
+    securityGroupIds:
+      - ${ssm:/gramsathi-ai/${self:provider.stage}/security-group-id}
+    subnetIds:
+      - ${ssm:/gramsathi-ai/${self:provider.stage}/subnet-id-1}
+      - ${ssm:/gramsathi-ai/${self:provider.stage}/subnet-id-2}
+
+# Package configuration
+package:
+  individually: true
+  patterns:
+    - '!.git/**'
+    - '!.pytest_cache/**'
+    - '!.hypothesis/**'
+    - '!tests/**'
+    - '!docs/**'
+    - '!*.md'
+    - '!.env*'
+
+functions:
+  # Main orchestration function
+  orchestrator:
+    handler: gramsathi_ai.api.lambda_handler.orchestrator_handler
+    description: Main orchestration function for voice processing
+    events:
+      - http:
+          path: /api/v1/process
+          method: post
+          cors: true
+    layers:
+      - ${self:custom.pythonRequirementsLayer}
+    environment:
+      FUNCTION_NAME: orchestrator
+  
+  # Voice processing function
+  voiceProcessor:
+    handler: gramsathi_ai.api.lambda_handler.voice_processor_handler
+    description: Handles voice input and audio processing
+    events:
+      - http:
+          path: /api/v1/voice/process
+          method: post
+          cors: true
+    layers:
+      - ${self:custom.pythonRequirementsLayer}
+    environment:
+      FUNCTION_NAME: voice_processor
+  
+  # Text fallback function
+  textProcessor:
+    handler: gramsathi_ai.api.lambda_handler.text_processor_handler
+    description: Handles text input as fallback
+    events:
+      - http:
+          path: /api/v1/text/process
+          method: post
+          cors: true
+    layers:
+      - ${self:custom.pythonRequirementsLayer}
+    environment:
+      FUNCTION_NAME: text_processor
+  
+  # Health check function
+  healthCheck:
+    handler: gramsathi_ai.api.lambda_handler.health_check_handler
+    description: Health check endpoint
+    events:
+      - http:
+          path: /health
+          method: get
+          cors: true
+    layers:
+      - ${self:custom.pythonRequirementsLayer}
+    environment:
+      FUNCTION_NAME: health_check
+
+# Custom configuration
+custom:
+  pythonRequirements:
+    dockerizePip: true
+    layer: true
+    slim: true
+    strip: false
+    zip: true
+    fileName: requirements.txt
+  
+  # Stage-specific configuration
+  stages:
+    dev:
+      logRetentionInDays: 7
+    staging:
+      logRetentionInDays: 14
+    prod:
+      logRetentionInDays: 30
+
+# CloudFormation resources
+resources:
+  Resources:
+    # S3 bucket for audio files
+    AudioBucket:
+      Type: AWS::S3::Bucket
+      Properties:
+        BucketName: gramsathi-ai-${self:provider.stage}-audio
+        LifecycleConfiguration:
+          Rules:
+            - Id: DeleteOldAudioFiles
+              Status: Enabled
+              ExpirationInDays: 7
+        PublicAccessBlockConfiguration:
+          BlockPublicAcls: true
+          BlockPublicPolicy: true
+          IgnorePublicAcls: true
+          RestrictPublicBuckets: true
+        BucketEncryption:
+          ServerSideEncryptionConfiguration:
+            - ServerSideEncryptionByDefault:
+                SSEAlgorithm: AES256
+    
+    # CloudWatch Log Groups
+    OrchestratorLogGroup:
+      Type: AWS::Logs::LogGroup
+      Properties:
+        LogGroupName: /aws/lambda/${self:service}-${self:provider.stage}-orchestrator
+        RetentionInDays: ${self:custom.stages.${self:provider.stage}.logRetentionInDays}
+    
+    VoiceProcessorLogGroup:
+      Type: AWS::Logs::LogGroup
+      Properties:
+        LogGroupName: /aws/lambda/${self:service}-${self:provider.stage}-voiceProcessor
+        RetentionInDays: ${self:custom.stages.${self:provider.stage}.logRetentionInDays}
+
+# Plugins
+plugins:
+  - serverless-python-requirements
+  - serverless-offline

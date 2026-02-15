@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\core\error_handler.py
+# hypothesis_version: 6.151.4
+
+['Please try again', 'Try using text input', 'alternative_service', 'cached_response', 'component', 'critical', 'details', 'en', 'error_code', 'error_message', 'error_type', 'fail', 'fallback_strategy', 'general_error', 'graceful_degradation', 'hi', 'high', 'language', 'low', 'medium', 'no_results_found', 'operation', 'retry', 'retry_after', 'retry_allowed', 'service_unavailable', 'session_id', 'severity', 'simplified_response', 'suggestions', 'te', 'technical_details', 'text_mode', 'transcription_failed', 'user_clarification', 'user_message', 'हिंदी चुनें', 'हिंदी में बोलें', 'తెలుగు ఎంచుకోండి', 'తెలుగులో మాట్లాడండి']

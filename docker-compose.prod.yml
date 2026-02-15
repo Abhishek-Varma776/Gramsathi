@@ -1,0 +1,70 @@
+# Docker Compose configuration for production-like environment
+# Use with: docker-compose -f docker-compose.yml -f docker-compose.prod.yml up
+
+version: '3.8'
+
+services:
+  gramsathi-ai:
+    # Production build
+    build:
+      context: .
+      target: production
+    # No volume mounts for code
+    volumes:
+      - ./logs:/app/logs
+      - ./certs:/app/certs:ro
+    # Production command
+    command: uvicorn gramsathi_ai.api.main:app --host 0.0.0.0 --port 8000 --workers 4
+    # Production environment
+    environment:
+      - APP_ENVIRONMENT=production
+      - APP_DEBUG=false
+      - SECURITY_FORCE_HTTPS=true
+      - MONITORING_LOG_LEVEL=WARNING
+    # Resource limits
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 2G
+        reservations:
+          cpus: '1'
+          memory: 1G
+    # Restart policy
+    restart: always
+
+  mongodb:
+    # Resource limits
+    deploy:
+      resources:
+        limits:
+          cpus: '1'
+          memory: 1G
+        reservations:
+          cpus: '0.5'
+          memory: 512M
+    restart: always
+
+  redis:
+    # Resource limits
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 512M
+        reservations:
+          cpus: '0.25'
+          memory: 256M
+    restart: always
+
+  elasticsearch:
+    # Resource limits
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 2G
+        reservations:
+          cpus: '1'
+          memory: 1G
+    restart: always

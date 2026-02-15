@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\azure\cognitiveservices\speech\speech.py
+# hypothesis_version: 6.151.4
+
+[256, 1000, 1024, 2048, 10000, 'AccuracyScore', 'AudioDataStream', 'AzureKeyCredential', 'CancellationDetails', 'CompletenessScore', 'Connection', 'DICTATION', 'Deprecated', 'Duration', 'ErrorType', 'FluencyScore', 'GA', 'Gender', 'Grapheme', 'NBest', 'NBestPhonemes', 'NoMatchDetails', 'Offset', 'Phoneme', 'Phonemes', 'PhraseListGrammar', 'Preview', 'PronScore', 'ProsodyScore', 'Python', 'RecognitionResult', 'ResultReason', 'Score', 'Status', 'Syllable', 'Syllables', 'SynthesisVoiceGender', 'SynthesisVoiceStatus', 'SynthesisVoiceType', 'TokenCredential', 'Word', 'Words', 'expires_on', 'false', 'female', 'infinite', 'male', 'neutral', 'pos must be provided', 'token', 'true', 'utf-8', '{}(reason={})', '{}(result=[{}])', '{}(session_id={})', '|']

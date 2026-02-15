@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\services\speech_to_text.py
+# hypothesis_version: 6.151.4
+
+[0.1, 'audio', 'audio_info', 'azure', 'azure_stt', 'config', 'duration', 'google', 'google_streaming', 'google_stt', 'hi-IN', 'speech_to_text', 'te-IN', 'wav']

@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\google\cloud\texttospeech_v1\types\__init__.py
+# hypothesis_version: 6.151.4
+
+['AdvancedVoiceOptions', 'AudioConfig', 'AudioEncoding', 'CustomPronunciations', 'CustomVoiceParams', 'ListVoicesRequest', 'ListVoicesResponse', 'MultiSpeakerMarkup', 'SsmlVoiceGender', 'StreamingAudioConfig', 'SynthesisInput', 'Voice', 'VoiceCloneParams', 'VoiceSelectionParams']

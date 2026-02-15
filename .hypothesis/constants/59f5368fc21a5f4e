@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elastic_transport\_async_transport.py
+# hypothesis_version: 6.151.4
+
+[0.0, 0.5, 10.0, 200, 299, 429, 502, 503, 504, ',', 'AsyncTransport', 'HEAD', 'N/A', 'SniffOptions', 'application/json', 'asyncio.Task[Any]', 'content-type']

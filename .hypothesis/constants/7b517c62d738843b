@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\openai\resources\__init__.py
+# hypothesis_version: 6.151.4
+
+['AsyncAudio', 'AsyncBatches', 'AsyncBeta', 'AsyncChat', 'AsyncCompletions', 'AsyncContainers', 'AsyncEmbeddings', 'AsyncEvals', 'AsyncFiles', 'AsyncFineTuning', 'AsyncImages', 'AsyncModels', 'AsyncModerations', 'AsyncUploads', 'AsyncVectorStores', 'AsyncVideos', 'Audio', 'AudioWithRawResponse', 'Batches', 'Beta', 'BetaWithRawResponse', 'Chat', 'ChatWithRawResponse', 'Completions', 'Containers', 'Embeddings', 'Evals', 'EvalsWithRawResponse', 'Files', 'FilesWithRawResponse', 'FineTuning', 'Images', 'Models', 'Moderations', 'Uploads', 'VectorStores', 'Videos']

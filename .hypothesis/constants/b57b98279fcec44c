@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\utils\auth.py
+# hypothesis_version: 6.151.4
+
+['*', 'Bearer', 'WWW-Authenticate', 'admin', 'ai_reasoner', 'client_id', 'created_at', 'knowledge_base', 'last_used', 'orchestrator', 'read:audio', 'read:cache', 'read:knowledge', 'scopes', 'service', 'service_name', 'speech_processor', 'sub', 'type', 'write:cache', 'write:knowledge', 'write:logs', 'write:responses', 'write:transcripts']

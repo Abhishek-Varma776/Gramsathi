@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\utils\audio.py
+# hypothesis_version: 6.151.4
+
+[-20.0, 0.1, 0.5, 1.0, 2.0, 4.0, 1000.0, 300, 512, 2048, 8000, 16000, 48000, '-ac', '1', 'channels', 'dBFS', 'db_level', 'duration', 'estimated_bitrate', 'flac', 'frame_count', 'm4a', 'mp3', 'ogg', 'sample_rate', 'sample_width', 'size_bytes', 'wav', 'webm']

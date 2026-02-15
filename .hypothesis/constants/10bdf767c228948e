@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\core\config.py
+# hypothesis_version: 6.151.4
+
+[0.1, 0.7, 1.0, 100, 300, 500, 1024, 3600, 5000, 8000, 8080, 10000, 16000, '*', '.env', '/api/v1', '/docs', '/metrics', '0.0.0.0', '0.1.0', '2023-12-01-preview', 'AI_', 'APP_', 'DB_', 'DELETE', 'GET', 'GramSathi AI', 'HS256', 'INFO', 'LINEAR16', 'MONITORING_', 'POST', 'PUT', 'SECURITY_', 'SPEECH_', 'chirp_3', 'development', 'environment', 'gemini-pro', 'gpt-4', 'gramsathi', 'gramsathi_ai', 'hi', 'hi-IN', 'hi-IN-Neural2-A', 'hi-IN-SwaraNeural', 'json', 'local', 'production', 'secret_key', 'staging', 'te', 'te-IN', 'te-IN-ShrutiNeural', 'te-IN-Standard-A', 'utf-8']

@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pymongo\synchronous\encryption.py
+# hypothesis_version: 6.151.4
+
+[0.001, 1000000.0, 443, 10000, '$$REMOVE', '$$this', '$addToSet', '$cond', '$currentDate', '$eq', '$filter', '$keyAltNames', '$ne', '$set', '.', 'Database', 'Indexed', 'MongoClient', 'Range', 'RangePreview', 'Unindexed', '_id', 'check_exists', 'cond', 'encryptedFields', 'equality', 'fields', 'input', 'keyAltNames', 'keyId', 'keyMaterial', 'key_expiration_ms', 'majority', 'masterKey', 'mongocryptd', 'range', 'timed out', 'updateDate', 'v']

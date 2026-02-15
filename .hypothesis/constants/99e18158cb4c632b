@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elastic_transport\_otel.py
+# hypothesis_version: 6.151.4
+
+['async_search.submit', 'db.statement', 'eql.search', 'esql.query', 'msearch', 'msearch_template', 'omit', 'raw', 'search', 'search_template', 'server.address', 'server.port', 'terms_enum', 'url.full', 'utf-8']

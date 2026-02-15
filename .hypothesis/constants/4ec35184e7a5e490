@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\elasticsearch\_sync\client\transform.py
+# hypothesis_version: 6.151.4
+
+['/_transform', '/_transform/_preview', '/_transform/_upgrade', 'DELETE', 'GET', 'POST', 'PUT', '_meta', 'accept', 'allow_no_match', 'application/json', 'content-type', 'defer_validation', 'delete_dest_index', 'description', 'dest', 'dry_run', 'error_trace', 'exclude_generated', 'filter_path', 'force', 'frequency', 'from', 'from_', 'human', 'latest', 'meta', 'pivot', 'pretty', 'retention_policy', 'settings', 'size', 'source', 'sync', 't.Literal[-1]', 't.Literal[0]', 'timeout', 'wait_for_checkpoint', 'wait_for_completion']

@@ -1,0 +1,4 @@
+# file: C:\Users\pujal\Downloads\GramSathi AI\gramsathi_ai\api\knowledge_base.py
+# hypothesis_version: 6.151.4
+
+[100, 500, 1000, '/education', '/education/search', '/health', '/jobs', '/jobs/search', '/jobs/{job_id}', '/knowledge-base', '/schemes', '/schemes/search', '/schemes/{scheme_id}', '/skills', '/skills/search', '/skills/{program_id}', '/stats', 'Filter by category', 'Filter by job type', 'Filter by location', 'Job not found', 'Optional filters', 'Original query', 'Scheme not found', 'Search query', 'Search results', 'cache', 'category', 'database', 'healthy', 'job_type', 'knowledge-base', 'level', 'location', 'overall', 'scheme_type', 'search', 'unhealthy']
