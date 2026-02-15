@@ -1,7 +1,17 @@
 [build]
-  command = "curl https://sh.rustup.rs -sSf | sh -s -- -y && source $HOME/.cargo/env && pip install --upgrade pip && pip install -r requirements.txt"
-  publish = "dist"
+  command = "bash netlify-build.sh"
+  publish = "frontend"
 
-[functions]
-  directory = "."
-  node_bundler = "esbuild"
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[context.production.environment]
+  # Backend API URL - Set this in Netlify Dashboard under Site settings > Environment variables
+  # Example: VITE_API_URL = "https://your-backend.onrender.com"
+  # or VITE_API_URL = "https://your-backend.railway.app"
+
+[context.deploy-preview.environment]
+  # For preview deployments, you can use a different backend URL
+  # VITE_API_URL = "https://your-staging-backend.onrender.com"
